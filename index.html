@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WANG WEIZE untuk Jane BEATRIX — Belajar Hokkien</title>
+<meta name="description" content="Belajar Hokkien untuk Jane Beatrix oleh Wang Weize. Dengan suara, tabel kosakata 100 kata, dan frasa harian." />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#0f172a; --card:#111827; --muted:#94a3b8; --text:#e5e7eb;
+  --brand:#22c55e; --accent:#f59e0b; --shadow:0 10px 25px rgba(0,0,0,.35)
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,sans-serif;background:
+ radial-gradient(1100px 520px at 10% -10%, rgba(34,197,94,.14), transparent 40%),
+ radial-gradient(780px 380px at 90% 10%, rgba(245,158,11,.14), transparent 40%), var(--bg); color:var(--text)}
+header{position:sticky;top:0;background:rgba(15,23,42,.88);backdrop-filter:blur(8px);border-bottom:1px solid rgba(148,163,184,.18);z-index:30}
+.container{max-width:1100px;margin:auto;padding:0 16px}
+nav a{color:var(--text);text-decoration:none;padding:8px 12px;border-radius:10px}
+nav a:hover{background:rgba(148,163,184,.15)}
+.brand{font-weight:800;display:flex;align-items:center;gap:8px}
+.dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#16a34a)}
+.hero{position:relative;margin:18px auto 8px}
+.hero img{width:100%;height:320px;object-fit:cover;border-radius:16px;border:1px solid rgba(148,163,184,.18);box-shadow:var(--shadow)}
+.pill{display:inline-block;background:rgba(34,197,94,.15);color:#bbf7d0;border:1px solid rgba(34,197,94,.35);padding:6px 10px;border-radius:999px;font-size:12px}
+.hero h1{font-size:clamp(28px,3.9vw,42px);line-height:1.2;margin:10px 0}
+.lead{color:var(--muted)}
+.btn{background:linear-gradient(135deg,var(--brand),#16a34a);color:#000;border:none;padding:12px 18px;border-radius:12px;cursor:pointer;font-weight:700}
+.btn.secondary{background:#1e293b;color:var(--text)}
+.card{background:var(--card);border:1px solid rgba(148,163,184,.18);border-radius:16px;padding:22px;box-shadow:var(--shadow);margin:18px 0}
+.hint{font-size:13px;color:#9ca3af}
+table{width:100%;border-collapse:collapse;margin-top:12px}
+th,td{padding:10px;border-bottom:1px dashed rgba(148,163,184,.25);vertical-align:top}
+th{color:#cbd5e1;font-size:14px;text-align:left}
+.badge{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(148,163,184,.25);padding:6px 10px;border-radius:10px}
+.kv b{color:#fff}
+footer{padding:24px;text-align:center;color:var(--muted)}
+input[type="search"]{width:100%;padding:12px 14px;border-radius:12px;background:#0b1220;color:var(--text);border:1px solid rgba(148,163,184,.25)}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
+.speak{padding:6px 10px;border:1px solid rgba(148,163,184,.3);background:#0b1220;color:#cbd5e1;border-radius:10px;cursor:pointer}
+.speak:hover{background:#0f172a}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:780px){.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="container" style="display:flex;align-items:center;justify-content:space-between;padding:10px 0">
+    <div class="brand"><span class="dot"></span> WANG WEIZE</div>
+    <nav class="row" aria-label="Navigasi">
+      <a href="#beranda">Beranda</a>
+      <a href="#frasa">Frasa</a>
+      <a href="#kosakata">100 Kosakata</a>
+      <a href="#tentang">Tentang</a>
+    </nav>
+  </div>
+</header>
+
+<main class="container">
+  <!-- HERO + FOTO -->
+  <section id="beranda" class="hero">
+    <img src="jane.jpg" alt="Jane Beatrix" />
+    <div style="position:absolute;left:24px;bottom:20px">
+      <div class="pill">BELAJAR HOKKIEN UNTUK JANE BEATRIX</div>
+      <h1>Halo, Jane 💚 yuk belajar Hokkien bareng Weize</h1>
+      <p class="lead">Tombol suara, frasa harian, dan kamus mini Hokkien–Mandarin–Indonesia.</p>
+      <div class="grid" style="margin-top:8px">
+        <a class="badge" href="https://www.tiktok.com/@wangweize" target="_blank" rel="noopener">🎵 TikTok: <b>@wangweize</b></a>
+        <a class="badge" href="https://www.instagram.com/wangweize" target="_blank" rel="noopener">📸 Instagram: <b>@wangweize</b></a>
+      </div>
+      <div class="controls">
+        <span class="hint">🔊 Pilih bahasa suara:</span>
+        <label class="badge"><input type="radio" name="voice" value="hokkien" checked /> Hokkien (ID)</label>
+        <label class="badge"><input type="radio" name="voice" value="mandarin" /> Mandarin (zh-CN)</label>
+        <label class="badge"><input type="radio" name="voice" value="indonesia" /> Indonesia (id-ID)</label>
+      </div>
+    </div>
+  </section>
+
+  <!-- FRASA HARIAN (15 ITEM) -->
+  <section id="frasa" class="card">
+    <h2 style="margin:0 0 6px">Percakapan Harian Hokkien 💬</h2>
+    <p class="hint">Klik tombol untuk mendengar pelafalan. Suara Hokkien dibacakan dengan pengucapan Indonesia (romanisasi).</p>
+    <div id="frasaWrap"></div>
+  </section>
+
+  <!-- KAMUS 100 KOSAKATA -->
+  <section id="kosakata" class="card">
+    <div class="grid" style="align-items:end">
+      <div>
+        <h2 style="margin:0 0 6px">100 Kosakata Hokkien ▸ Mandarin ▸ Indonesia</h2>
+        <p class="hint">Cari dengan bahasa apa saja (Hokkien, Hanzi, Pinyin, atau Indonesia).</p>
+      </div>
+      <input id="search" type="search" placeholder="Cari kata Hokkien / Mandarin / Pinyin / Indonesia..." />
+    </div>
+
+    <table id="tbl">
+      <thead>
+        <tr>
+          <th style="width:22%">Hokkien</th>
+          <th style="width:22%">Mandarin (汉字)</th>
+          <th style="width:22%">Pinyin</th>
+          <th>Arti (Indonesia)</th>
+          <th style="width:120px">Dengarkan</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </section>
+
+  <section id="tentang" class="card">
+    <h3 style="margin:0 0 6px">Tentang situs ini</h3>
+    <p class="kv">Dibuat oleh <b>Wang Weize</b> untuk <b>Jane Beatrix</b> • <span id="year"></span></p>
+    <p class="hint">Data kosakata diolah dari berbagai materi belajar; pelafalan Hokkien menggunakan romanisasi (dibacakan mesin).</p>
+  </section>
+</main>
+
+<footer>💚 Semangat belajar! Klik suara sesering mungkin biar lidah makin lancar.</footer>
+
+<script>
+/* ====== UTIL SUARA ====== */
+function currentVoiceMode(){
+  const v = document.querySelector('input[name="voice"]:checked')?.value || 'hokkien';
+  if(v==='mandarin') return {lang:'zh-CN', rate:1.0};
+  if(v==='indonesia') return {lang:'id-ID', rate:1.0};
+  return {lang:'id-ID', rate:1.05}; // Hokkien (roman) dibaca gaya ID
+}
+function speak(text, langPref){
+  const u = new SpeechSynthesisUtterance(text);
+  const pref = currentVoiceMode();
+  // override jika tombol khusus
+  if(langPref==='zh') { u.lang='zh-CN'; u.rate=1.0; }
+  else if(langPref==='id') { u.lang='id-ID'; u.rate=1.0; }
+  else { u.lang=pref.lang; u.rate=pref.rate; }
+  window.speechSynthesis.cancel();
+  window.speechSynthesis.speak(u);
+}
+
+/* ====== DATA FRASA 15 ====== */
+const frasa15 = [
+  ["Mau ngapain","BE CHONG SIA"],
+  ["Mau ke mana","BE KHI TO UI"],
+  ["Suka tidak","U KIAY BO"],
+  ["Mau tidak","BE BO"],
+  ["Sakit tidak","U THIA BO"],
+  ["Kedengaran gak","U THIA TIO BO"],
+  ["Paham tidak","THIAU BO"],
+  ["Sudah makan belum","CIAK PA BUE"],
+  ["Pengen makan apa","SIU BE CIA SIAMI"],
+  ["Mau mandi belum","BE SUE SINGKHU ABUE"],
+  ["Bajumu kotor atau belum","CIAK YIO-A ABUE"],
+  ["Mau tidur tidak","SIU BE KHUN BO"],
+  ["Rumahmu di mana","DI E SA KHENG TI TO"],
+  ["Begini oke nggak","ANE HO BO"],
+  ["Enak tidak","U HO CIAK BO"],
+];
+const frasaWrap = document.getElementById('frasaWrap');
+frasaWrap.innerHTML = `
+  <table>
+    <thead><tr><th>Indonesia</th><th>Hokkien</th><th style="width:120px">Dengarkan</th></tr></thead>
+    <tbody>
+      ${frasa15.map(r=>`
+        <tr>
+          <td>${r[0]}</td>
+          <td><b>${r[1]}</b></td>
+          <td><button class="speak" onclick="speak('${r[1]}')">Suara</button></td>
+        </tr>`).join('')}
+    </tbody>
+  </table>`;
+
+/* ====== DATA 100 KOSAKATA (Hokkien, Hanzi, Pinyin, Indo) ====== */
+const data = [
+  ["guá","我","wǒ","saya"],
+  ["lí","你","nǐ","kamu"],
+  ["i","他 / 她","tā","dia (laki/perempuan)"],
+  ["lán","咱們","zánmen","kita (termasuk lawan bicara)"],
+  ["gún","我們","wǒmen","kita (tidak termasuk lawan bicara)"],
+  ["in","他們","tāmen","mereka"],
+  ["chia̍h","吃","chī","makan"],
+  ["lim","喝","hē","minum"],
+  ["khì","去","qù","pergi"],
+  ["lâi","来","lái","datang"],
+  ["kong","说 / 講","shuō / jiǎng","bicara"],
+  ["chhōe","找","zhǎo","cari"],
+  ["sè","写","xiě","menulis"],
+  ["khòaⁿ","看","kàn","melihat"],
+  ["thiaⁿ","听","tīng","mendengar"],
+  ["beh","要","yào","mau"],
+  ["bô","没有","méiyǒu","tidak punya"],
+  ["ū","有","yǒu","punya"],
+  ["hó","好","hǎo","baik"],
+  ["bô hó","不好","bù hǎo","tidak baik"],
+  ["kám","吗 / 是否","ma / shìfǒu","apakah"],
+  ["sí","死","sǐ","mati"],
+  ["kah","和 / 跟","hé / gēn","dengan"],
+  ["hām","混","hùn","campur"],
+  ["lâng","人","rén","orang"],
+  ["chhia","车","chē","mobil / kendaraan"],
+  ["pang","帮","bāng","tolong"],
+  ["chhiū","手","shǒu","tangan"],
+  ["kha","脚 / 腿","jiǎo / tuǐ","kaki"],
+  ["bīn","脸","liǎn","wajah"],
+  ["chhá","炒","chǎo","masak (goreng)"],
+  ["pàng-káng","睡觉","shuìjiào","tidur"],
+  ["lâi-pài","星期","xīngqī","minggu"],
+  ["jit-pún","日本","Rìběn","Jepang"],
+  ["bē","不会","bù huì","tidak bisa"],
+  ["ē","会","huì","bisa"],
+  ["piān","骗","piàn","bohong"],
+  ["sī","是","shì","adalah"],
+  ["mā","也","yě","juga"],
+  ["lō","咯 / 啦","luo / la","partikel: ya / lho"],
+  ["sió-á","小孩","xiǎohái","anak kecil"],
+  ["ta-pó","奶奶","nǎinai","nenek"],
+  ["kong-kong","爷爷","yéye","kakek"],
+  ["chhit-á","擦子 / 掃帚","cāzi / sàozhǒu","penghapus / sapu"],
+  ["chú","家 / 房子","jiā / fángzi","rumah"],
+  ["chhiu-bē","肥皂","féizào","sabun"],
+  ["chhit-thâu","牙刷","yáshuā","sikat gigi"],
+  ["chháu","臭","chòu","bau / busuk"],
+  ["bēh","要","yào","mau"],
+  ["gua̍t-bó","女朋友","nǚ péngyǒu","pacar perempuan"],
+  ["gua̍t-ná","男朋友","nán péngyǒu","pacar laki-laki"],
+  ["khì piān","去骗","qù piàn","pergi bohong"],
+  ["chhit-sî","手表","shǒubiǎo","jam tangan"],
+  ["lâu","老","lǎo","tua"],
+  ["sió","小","xiǎo","kecil"],
+  ["chhiu-thiⁿ","窗户","chuānghu","jendela"],
+  ["chhà-pn̄g","炒饭","chǎofàn","nasi goreng"],
+  ["mi̍h","什么","shénme","apa"],
+  ["sió-tsú","老板","lǎobǎn","bos kecil / pemilik toko"],
+  ["chia","辆","liàng","(satuan kendaraan)"],
+  ["ê","的","de","partikel kepemilikan"],
+  ["hō͘","给","gěi","memberi"],
+  ["tńg","等","děng","tunggu"],
+  ["hāi","还 / 拿去","hái / ná qù","berikan / antarkan"],
+  ["chiú-kha","汤匙","tāngchí","sendok"],
+  ["tuì","从","cóng","dari"],
+  ["tsò","做","zuò","buat / melakukan"],
+  ["sái","要 / 得","yào / děi","harus"],
+  ["hō͘-hó","祝好","zhù hǎo","semoga baik"],
+  ["sîn-seⁿ","老师","lǎoshī","guru"],
+  ["lí hó bô?","你好吗？","nǐ hǎo ma?","apa kabar?"],
+  ["guá hó","我很好","wǒ hěn hǎo","saya baik"],
+  ["bô hó","不好","bù hǎo","tidak baik"],
+  ["khah hó","更好","gèng hǎo","lebih baik"],
+  ["chin hó","非常好","fēicháng hǎo","sangat baik"],
+  ["tāi-á","哥哥","gēge","kakak laki-laki"],
+  ["sió-á","弟弟 / 妹妹","dìdi / mèimei","adik"],
+  ["chhit-á-kong","爱唠叨","ài láodāo","cerewet"],
+  ["bô-chái","不知道","bù zhīdào","tidak tahu"],
+  ["chài","知道","zhīdào","tahu"],
+  ["hó chia̍h","好吃","hǎochī","enak dimakan"],
+  ["hó khòaⁿ","好看","hǎokàn","enak dilihat"],
+  ["pài-seⁿ","对不起","duìbuqǐ","maaf"],
+  ["m̄-khì","没礼貌","méi lǐmào","tidak sopan"],
+  ["sî-kan","时间","shíjiān","waktu"],
+  ["chhùi","漂亮","piàoliàng","cantik"],
+  ["súi","帅 / 好看","shuài / hǎokàn","tampan / bagus"],
+  ["kiáⁿ","怕","pà","takut"],
+  ["pàng","放","fàng","taruh"],
+  ["tshut-lâi","出来","chūlái","keluar"],
+  ["jī-pún","日本","Rìběn","Jepang"],
+  ["tò-siā","谢谢","xièxie","terima kasih"],
+  ["bô-iāu","不需要","bù xūyào","tidak perlu"],
+  ["khì-á","小孩","xiǎohái","anak kecil (panggilan)"],
+  ["sió-liān","情人 / 爱人","qíngrén / àirén","pacar (sayang)"],
+  ["phah","打","dǎ","pukul"],
+  ["tī-tō","哪里","nǎlǐ / nǎbiān","di mana"],
+  ["chhut-thâu","出门","chūmén","keluar rumah"],
+  ["jī","字","zì","huruf / karakter"],
+  ["chhè","车","chē","mobil / kereta"],
+];
+
+/* render table */
+const tbody = document.querySelector('#tbl tbody');
+function render(filter=''){
+  const q = filter.trim().toLowerCase();
+  tbody.innerHTML = data.filter(r=>{
+    if(!q) return true;
+    return r.some(x=>String(x).toLowerCase().includes(q));
+  }).map(r=>`
+    <tr>
+      <td><b>${r[0]}</b></td>
+      <td>${r[1]}</td>
+      <td>${r[2]}</td>
+      <td>${r[3]}</td>
+      <td style="display:flex;gap:6px;flex-wrap:wrap">
+        <button class="speak" title="Hokkien" onclick="speak('${r[0]}')">Hokkien</button>
+        <button class="speak" title="Mandarin" onclick="speak('${r[1]}','zh')">Mandarin</button>
+        <button class="speak" title="Indonesia" onclick="speak('${r[3]}','id')">Indonesia</button>
+      </td>
+    </tr>
+  `).join('');
+}
+render();
+document.getElementById('search').addEventListener('input', e=>render(e.target.value));
+
+/* footer year */
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
